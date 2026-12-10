@@ -1,4 +1,4 @@
-function [TrialMask, MaskSummary] = build_analysis_trial_mask_3s()
+function [TrialMask, MaskSummary] = build_analysis_trial_mask()
 % Máscara canónica de ensayos para las métricas de 3 s.
 % Study inputs and generated outputs are not distributed with this code.
 

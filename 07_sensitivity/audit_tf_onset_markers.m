@@ -1,4 +1,4 @@
-function Audit = IT2_TF_01_auditar_onsets(eegRoot, outputParent)
+function Audit = audit_tf_onset_markers(eegRoot, outputParent)
 % Auditoría de marcas de los ensayos, insumo de la reconstrucción.
 % Study inputs and generated outputs are not distributed with this code.
 

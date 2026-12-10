@@ -1,4 +1,4 @@
-function Run = IT2_TF_03_permutation_SLST_onset(inputFile,finalRoot)
+function Run = test_onset_aligned_tf_clusters(inputFile,finalRoot)
 % Permutación de sensibilidad con parámetros del test principal; necesita su fuente para trazabilidad.
 % Study inputs and generated outputs are not distributed with this code.
 
@@ -8,8 +8,8 @@ end
 finalRoot = char(finalRoot);
 assert(nargin >= 1 && ~isempty(inputFile), 'Pass the approved full-run file explicitly.');
 inputFile = char(inputFile);
-originalScript = fullfile(fileparts(fileparts(mfilename('fullpath'))),'emg', ...
-    'PASO_EMG_TF_03_permutation_cluster_markerlocked_canonico.m');
+originalScript = fullfile(fileparts(fileparts(mfilename('fullpath'))), ...
+    '04_time_frequency', 'test_instruction_aligned_tf_clusters.m');
 assert(isfile(inputFile), 'Accepted FULL reconstruction not found: %s',inputFile);
 assert(isfile(originalScript), 'Original test source not found: %s',originalScript);
 assert(exist('bwconncomp','file') == 2, ...

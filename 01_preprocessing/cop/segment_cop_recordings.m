@@ -1,4 +1,4 @@
-function outputFile = segmentar_cop_estudio(outputDir)
+function outputFile = segment_cop_recordings(outputDir)
 % Interactively segment the CoP CSVs listed in the authorized cohort.
 % Accepted segments and review outputs contain data; keep them outside Git.
 
@@ -27,7 +27,7 @@ for i = 1:height(cohort)
             warning('Missing a CoP input; skipping that block.');
             continue
         end
-        segments = detectar_y_segmentar_SLST(path,fs);
+        segments = review_cop_trial_segments(path,fs);
         segmentos_todos.(subject).(block) = segments;
         nManual = sum([segments.manual]);
         Index = [Index; table(string(subject),categorical(group),categorical(string(block)), ...

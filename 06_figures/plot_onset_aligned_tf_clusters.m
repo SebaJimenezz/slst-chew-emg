@@ -1,4 +1,4 @@
-function Run = IT2_TF_06_figura_estilo_anterior(resultFile,finalRoot)
+function Run = plot_onset_aligned_tf_clusters(resultFile,finalRoot)
 % Fuente de `SUP_TF.pdf`: clústeres observados no significativos; verificar entrada exacta del export final.
 % Study inputs and generated outputs are not distributed with this code.
 
@@ -69,9 +69,9 @@ Labels = struct('Baseline','Baseline','NoChew','No-chew','Chew','Chew', ...
 Style.Labels = Labels;
 Style.Palette = 'original IT1 blue-white-red';
 Style.ReferencePDF = 'Main time-frequency figure';
-Style.GroupScriptReference = 'IT1_figura_TF_B3B2_grupos_paneles_separados.m';
-Style.InteractionScriptReference = 'IT1_figura_TF_interaccion_paneles_separados.m';
-Style.TypographyReference = 'IT1_figura_TF_interaccion_v5.m';
+Style.GroupScriptReference = 'plot_tf_group_maps.m';
+Style.InteractionScriptReference = 'Archived separate-panel TF contrast layout';
+Style.TypographyReference = 'plot_tf_group_contrast.m';
 Style.MaskPolicy = 'same union of exact saved between-group observed masks in all three panels';
 Style.ContourPolicy = 'dashed black observed-mask boundary; neither cluster passed bilateral FWER correction';
 Style.Selection = 'two largest cluster masses; no P-based filter; C1/C2 chronological display aliases only';

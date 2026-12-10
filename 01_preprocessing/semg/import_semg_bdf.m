@@ -1,4 +1,4 @@
-function extraer_semg_desde_bdf()
+function import_semg_bdf()
 % Import BDF and preserve the study's standard and alternate EMG channel order.
 % Source variant covers regular imports; reconstruction or joins of individual
 % recordings are not automated here. Requires EEGLAB with BIOSIG.

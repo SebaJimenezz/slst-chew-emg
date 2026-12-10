@@ -1,4 +1,4 @@
-function Run = IT2_TF_02_reconstruir_mapas(mode, eegRoot, outputParent)
+function Run = build_onset_aligned_tf_maps(mode, eegRoot, outputParent)
 % Reconstrucción por inicio de ensayo sin cambiar la referencia de potencia preinstrucción.
 % Study inputs and generated outputs are not distributed with this code.
 

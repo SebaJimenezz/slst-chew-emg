@@ -1,4 +1,4 @@
-function [PosturoTrials, ReproductionCheck] = recompute_posturo_metrics_canonical()
+function [PosturoTrials, ReproductionCheck] = recompute_cop_trial_metrics()
 % Cálculo de métricas y comparación con originales. La rutina también reincorpora valores originales de elipse: no tratar esta copia como una reconstrucción autosuficiente.
 % Study inputs and generated outputs are not distributed with this code.
 

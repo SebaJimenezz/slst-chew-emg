@@ -1,4 +1,4 @@
-function [Inventory, Summary] = build_emg_cop_trial_inventory()
+function [Inventory, Summary] = build_semg_cop_trial_inventory()
 % Inventario conjunto CoP–sEMG; cotejar con la ejecución operativa.
 % Study inputs and generated outputs are not distributed with this code.
 

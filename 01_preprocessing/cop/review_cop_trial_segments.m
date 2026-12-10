@@ -1,9 +1,9 @@
-function segmentos = detectar_y_segmentar_SLST(ruta_csv, fs)
+function segmentos = review_cop_trial_segments(ruta_csv, fs)
 % Segment continuous CoP CSVs using automatic detection and interactive review.
 % The detection filter does not alter the recorded signal returned in Data.
 persistent showedBanner
 if isempty(showedBanner) || ~showedBanner
-    fprintf('[SLST] detectar_y_segmentar_SLST v3 (hysteresis+derivative) activo.\n');
+    fprintf('[SLST] review_cop_trial_segments v3 (hysteresis+derivative) activo.\n');
     showedBanner = true;
 end
 

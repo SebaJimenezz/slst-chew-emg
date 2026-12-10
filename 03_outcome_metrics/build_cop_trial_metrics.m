@@ -9,11 +9,11 @@ if isempty(scriptPath)
 end
 
 codeDir = fileparts(scriptPath);
-helperFile = fullfile(codeDir, 'recompute_posturo_metrics_canonical.m');
+helperFile = fullfile(codeDir, 'recompute_cop_trial_metrics.m');
 
 if ~isfile(helperFile)
     error(['Falta la función auxiliar:\n%s\n\n' ...
-        'Verifique que los dos archivos del Paso 01 estén en la misma carpeta.'], ...
+        'Keep both CoP metric files in the same folder.'], ...
         helperFile);
 end
 
@@ -21,7 +21,7 @@ addpath(codeDir);
 
 fprintf('\n=== PASO 01: TRIALS CANONICOS DE POSTUROGRAFIA ===\n');
 [PosturoTrials, ReproductionCheck] = ...
-    recompute_posturo_metrics_canonical();
+    recompute_cop_trial_metrics();
 
 fprintf('\n=== CONTROL PRINCIPAL ===\n');
 fprintf('Trials creados: %d (esperado: 1209)\n', height(PosturoTrials));
