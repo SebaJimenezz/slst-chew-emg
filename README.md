@@ -2,6 +2,8 @@
 
 This repository contains selected MATLAB analysis scripts for the manuscript **“Chewing-related changes in ankle muscle activity and spectral power are modulated by oral anesthesia during single-leg stance”**.
 
+**Preprint:** [bioRxiv, version 1](https://www.biorxiv.org/content/10.64898/2026.11.23.768621v1) · DOI: `10.64898/2026.11.23.768621`.
+
 It includes source code only: the original working directory, study data, and analysis outputs are not included. Folders group scripts by analysis stage, and script names describe their purpose.
 
 | Folder | Contents |
