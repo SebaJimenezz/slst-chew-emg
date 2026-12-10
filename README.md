@@ -1,6 +1,8 @@
 # Mastication and single-leg stance: MATLAB analysis code
 
-This repository contains selected MATLAB scripts for a study of mastication, oral anesthesia, and single-leg stance. It includes source code only: the original working directory, study data, and analysis outputs are not included. Script and folder names are retained so they can be matched to the original analysis workflow.
+This repository contains selected MATLAB analysis scripts for the manuscript **“Chewing-related changes in ankle muscle activity and spectral power are modulated by oral anesthesia during single-leg stance”**.
+
+It includes source code only: the original working directory, study data, and analysis outputs are not included. Script and folder names are retained so they can be matched to the original analysis workflow.
 
 ## Setup and external inputs
 
